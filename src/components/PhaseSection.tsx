@@ -26,20 +26,18 @@ export function PhaseSection({
   return (
     <section className={`py-20 ${backgroundColor}`}>
       <div className="container mx-auto px-4">
-        <div className={`grid lg:grid-cols-2 gap-12 items-center ${!isPhase1 ? 'lg:grid-flow-col-reverse' : ''}`}>
-          {/* Image */}
+        <div className={`grid lg:grid-cols-2 gap-14 items-center ${!isPhase1 ? 'lg:grid-flow-col-reverse' : ''}`}>
           <div className={`flex justify-center ${!isPhase1 ? 'lg:order-2' : ''}`}>
             <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-wellness-green/20 via-wellness-yellow/20 to-wellness-pink/20 rounded-3xl blur-xl"></div>
+              <div className="absolute -inset-5 bg-gradient-to-r from-wellness-green/15 via-wellness-yellow/15 to-wellness-pink/20 rounded-3xl blur-2xl" />
               <img
                 src={image}
                 alt={`Phase ${phase} Laddu with ${phase === 1 ? 'flaxseeds and pumpkin seeds' : 'sesame seeds and sunflower seeds'}`}
-                className="relative w-full max-w-lg h-auto object-contain shadow-card rounded-2xl"
+                className="relative w-full max-w-lg h-auto object-contain shadow-card rounded-2xl border border-white/50"
               />
             </div>
           </div>
 
-          {/* Content */}
           <div className={`space-y-8 ${!isPhase1 ? 'lg:order-1' : ''}`}>
             <div>
               <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -51,7 +49,7 @@ export function PhaseSection({
             </div>
 
             <div className="grid gap-6">
-              <div className="bg-white/50 p-6 rounded-2xl shadow-soft">
+              <div className="card-warm p-6">
                 <h3 className="font-heading text-xl font-semibold text-wellness-green mb-3">
                   When to Take
                 </h3>
@@ -60,14 +58,14 @@ export function PhaseSection({
                 </p>
               </div>
 
-              <div className="bg-white/50 p-6 rounded-2xl shadow-soft">
+              <div className="card-warm p-6">
                 <h3 className="font-heading text-xl font-semibold text-wellness-green mb-3">
                   Key Benefits
                 </h3>
-                <ul className="space-y-2">
+                <ul className="space-y-3">
                   {benefits.map((benefit, index) => (
-                    <li key={index} className="flex items-center text-lg text-foreground">
-                      <span className="w-2 h-2 bg-wellness-green rounded-full mr-3"></span>
+                    <li key={index} className="flex items-start text-lg text-foreground">
+                      <span className="w-2 h-2 mt-2.5 rounded-full bg-wellness-green flex-shrink-0 mr-3" />
                       {benefit}
                     </li>
                   ))}

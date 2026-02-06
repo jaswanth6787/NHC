@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import { Mail, Phone, MapPin, Building, Send, CheckCircle, MessageSquare, User } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -141,10 +142,10 @@ const ContactUs = () => {
                   <div>
                     <p className="font-semibold text-gray-900 text-sm uppercase tracking-wide">Phone</p>
                     <a 
-                      href="tel:+917660922416" 
+                      href="tel:+91XXXXXXXXXX" 
                       className="text-green-600 hover:text-green-700 hover:underline text-lg font-medium"
                     >
-                      +917660922416
+                      +91XXXXXXXXXX
                     </a>
                   </div>
                 </div>
@@ -299,6 +300,7 @@ const ContactUs = () => {
           </div>
         </div>
       </div>
+      <Footer />
     </div>
   );
 };

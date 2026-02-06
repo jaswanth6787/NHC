@@ -50,11 +50,11 @@ export function BenefitsSection() {
           {benefits.map((benefit, index) => {
             const Icon = benefit.icon;
             return (
-              <div 
+              <div
                 key={index}
-                className="bg-white/80 backdrop-blur-sm p-8 rounded-2xl shadow-card hover:shadow-hero transition-smooth hover:scale-105"
+                className="card-warm p-8 hover:shadow-hero transition-smooth hover:-translate-y-1 hover:border-wellness-green/20"
               >
-                <div className="flex items-center justify-center w-16 h-16 bg-wellness-green/10 rounded-2xl mb-6 mx-auto">
+                <div className="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-wellness-green/15 to-wellness-green-light/50 rounded-2xl mb-6 mx-auto">
                   <Icon className="w-8 h-8 text-wellness-green" />
                 </div>
                 <h3 className="font-heading text-xl font-semibold text-foreground mb-4 text-center">

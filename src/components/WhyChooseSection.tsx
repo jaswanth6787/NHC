@@ -57,52 +57,49 @@ export function WhyChooseSection() {
         </div>
         
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white/80 backdrop-blur-sm rounded-3xl shadow-hero p-2 md:p-8">
-            {/* Desktop Header */}
-            <div className="hidden md:grid md:grid-cols-3 gap-8 mb-8">
+          <div className="card-warm rounded-3xl p-4 md:p-8 border-wellness-green/10">
+            <div className="hidden md:grid md:grid-cols-3 gap-8 mb-8 pb-4 border-b border-border/60">
               <div className="text-center">
-                <h3 className="font-heading text-xl font-semibold text-foreground mb-2">
+                <h3 className="font-heading text-xl font-semibold text-foreground">
                   Features
                 </h3>
               </div>
               <div className="text-center">
-                <h3 className="font-heading text-xl font-semibold text-wellness-green mb-2">
+                <h3 className="font-heading text-xl font-semibold text-wellness-green">
                   Our Laddus
                 </h3>
               </div>
               <div className="text-center">
-                <h3 className="font-heading text-xl font-semibold text-muted-foreground mb-2">
+                <h3 className="font-heading text-xl font-semibold text-muted-foreground">
                   Other Products
                 </h3>
               </div>
             </div>
-            
-            {/* Mobile: Stacked Cards */}
+
             <div className="md:hidden space-y-3 mb-6">
               {comparisons.map((item, index) => (
-                <div key={index} className="flex items-center justify-between bg-wellness-green/5 rounded-xl p-4">
+                <div key={index} className="flex items-center justify-between card-warm rounded-xl p-4 border-wellness-green/10">
                   <div className="text-foreground font-medium text-sm flex-1">
                     {item.feature}
                   </div>
-                  <div className="flex gap-4 items-center ml-4">
-                    <Check className="w-5 h-5 text-wellness-green flex-shrink-0" />
-                  </div>
+                  <Check className="w-5 h-5 text-wellness-green flex-shrink-0" />
                 </div>
               ))}
             </div>
-            
-            {/* Desktop: Table Layout */}
-            <div className="hidden md:block space-y-4">
+
+            <div className="hidden md:block space-y-0">
               {comparisons.map((item, index) => (
-                <div key={index} className="grid md:grid-cols-3 gap-8 items-center py-4 border-b border-gray-100 last:border-b-0">
+                <div key={index} className="grid md:grid-cols-3 gap-8 items-center py-4 border-b border-border/50 last:border-b-0">
                   <div className="text-foreground font-medium">
                     {item.feature}
                   </div>
                   <div className="flex justify-center">
-                    <Check className="w-6 h-6 text-wellness-green" />
+                    <div className="w-8 h-8 rounded-full bg-wellness-green/15 flex items-center justify-center">
+                      <Check className="w-5 h-5 text-wellness-green" />
+                    </div>
                   </div>
                   <div className="flex justify-center">
-                    <X className="w-6 h-6 text-muted-foreground" />
+                    <X className="w-5 h-5 text-muted-foreground/70" />
                   </div>
                 </div>
               ))}

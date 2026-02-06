@@ -26,7 +26,7 @@ const faqData = [
 
 export function FAQSection() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 section-cream">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -43,9 +43,9 @@ export function FAQSection() {
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="bg-wellness-cream/50 rounded-2xl px-6 border-none shadow-soft"
+                className="card-warm rounded-2xl px-6 border-wellness-green/10 data-[state=open]:border-wellness-green/30 transition-smooth"
               >
-                <AccordionTrigger className="text-left font-heading text-lg font-semibold text-foreground hover:no-underline py-6">
+                <AccordionTrigger className="text-left font-heading text-lg font-semibold text-foreground hover:no-underline py-6 hover:text-wellness-green transition-colors">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-base text-muted-foreground leading-relaxed pb-6">

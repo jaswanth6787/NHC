@@ -8,8 +8,8 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "bg-primary text-primary-foreground shadow-soft hover:bg-primary/90",
-        wellness: "bg-wellness-green text-white shadow-soft hover:bg-wellness-green/90 hover:shadow-card",
-        hero: "bg-wellness-green text-white shadow-hero hover:bg-wellness-green/90 hover:scale-105 transition-bounce text-lg px-8 py-4",
+        wellness: "bg-wellness-green text-white shadow-soft hover:bg-wellness-green/90 hover:shadow-card hover:-translate-y-0.5",
+        hero: "bg-gradient-to-r from-wellness-green to-wellness-green/90 text-white shadow-hero hover:shadow-card hover:scale-[1.02] transition-bounce text-lg px-8 py-4",
         secondary: "bg-secondary text-secondary-foreground shadow-soft hover:bg-secondary/80",
         outline: "border border-wellness-green text-wellness-green bg-white hover:bg-wellness-green hover:text-white shadow-soft",
         ghost: "hover:bg-wellness-green-light hover:text-wellness-green",

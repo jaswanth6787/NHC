@@ -6,61 +6,59 @@
 
 @layer base {
   :root {
-    /* Natural wellness color palette */
-    --background: 42 50% 96%;
-    /* Soft cream */
-    --foreground: 25 30% 25%;
-    /* Warm dark brown */
+    /* Warm, inviting wellness palette */
+    --background: 38 45% 97%;
+    /* Warm ivory */
+    --foreground: 24 25% 22%;
+    /* Warm charcoal */
 
     --card: 0 0% 100%;
-    /* Pure white */
-    --card-foreground: 25 30% 25%;
+    --card-foreground: 24 25% 22%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 25 30% 25%;
+    --popover-foreground: 24 25% 22%;
 
-    /* Wellness brand colors */
-    --primary: 120 25% 55%;
-    /* Soft sage green */
+    /* Pleasant brand colors */
+    --primary: 158 36% 48%;
+    /* Warm sage/teal */
     --primary-foreground: 0 0% 100%;
-    --primary-light: 120 35% 85%;
-    /* Light sage */
+    --primary-light: 158 30% 88%;
 
-    --secondary: 340 50% 85%;
-    /* Soft pink */
-    --secondary-foreground: 25 30% 25%;
+    --secondary: 350 45% 82%;
+    /* Dusty rose */
+    --secondary-foreground: 24 25% 22%;
 
-    --accent: 50 65% 88%;
-    /* Light yellow */
-    --accent-foreground: 25 30% 25%;
+    --accent: 42 85% 75%;
+    /* Warm honey */
+    --accent-foreground: 24 25% 22%;
 
-    --wellness-cream: 42 50% 96%;
-    --wellness-pink: 340 50% 85%;
-    --wellness-yellow: 50 65% 88%;
-    --wellness-green: 120 25% 55%;
-    --wellness-green-light: 120 35% 85%;
+    --wellness-cream: 38 45% 97%;
+    --wellness-pink: 350 55% 88%;
+    --wellness-yellow: 42 85% 82%;
+    --wellness-green: 158 36% 48%;
+    --wellness-green-light: 158 35% 90%;
 
-    --muted: 42 30% 90%;
-    --muted-foreground: 25 20% 45%;
+    --muted: 38 35% 92%;
+    --muted-foreground: 24 18% 42%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 42 30% 88%;
-    --input: 42 30% 88%;
-    --ring: 120 25% 55%;
+    --border: 38 30% 90%;
+    --input: 38 30% 90%;
+    --ring: 158 36% 48%;
 
     --radius: 1rem;
 
-    /* Gradients */
-    --gradient-wellness: linear-gradient(135deg, hsl(var(--wellness-cream)) 0%, hsl(var(--wellness-pink)) 50%, hsl(var(--wellness-yellow)) 100%);
-    --gradient-soft: linear-gradient(180deg, hsl(var(--wellness-green-light)) 0%, hsl(var(--wellness-cream)) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(var(--wellness-cream)) 0%, hsl(var(--wellness-green-light)) 100%);
+    /* Rich gradients */
+    --gradient-wellness: linear-gradient(145deg, hsl(38 50% 97%) 0%, hsl(350 45% 94%) 35%, hsl(42 70% 92%) 70%, hsl(158 25% 94%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(var(--wellness-green-light)) 0%, hsl(var(--wellness-cream)) 50%, hsl(var(--wellness-pink) / 0.4) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(38 55% 97%) 0%, hsl(158 30% 94%) 40%, hsl(350 40% 95%) 100%);
 
-    /* Shadows */
-    --shadow-soft: 0 4px 20px -4px hsl(var(--wellness-green) / 0.15);
-    --shadow-card: 0 8px 30px -8px hsl(var(--wellness-green) / 0.2);
-    --shadow-hero: 0 20px 60px -20px hsl(var(--wellness-green) / 0.25);
+    /* Softer, warmer shadows */
+    --shadow-soft: 0 4px 24px -4px hsl(158 36% 48% / 0.12), 0 2px 8px -2px hsl(350 45% 50% / 0.06);
+    --shadow-card: 0 10px 40px -10px hsl(158 36% 48% / 0.15), 0 4px 12px -4px hsl(24 25% 22% / 0.06);
+    --shadow-hero: 0 24px 64px -16px hsl(158 36% 48% / 0.2), 0 8px 24px -8px hsl(350 45% 50% / 0.08);
 
     /* Typography */
     --font-heading: 'Playfair Display', serif;
@@ -68,7 +66,7 @@
 
     /* Animations */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -78,11 +76,6 @@
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
-
-    /* Wellness-themed colors */
-    --wellness-pink: 340 75% 85%;
-    --wellness-green: 140 45% 70%;
-    --wellness-cream: 40 40% 95%;
   }
 
   .dark {
@@ -190,5 +183,54 @@
 
   .transition-bounce {
     transition: var(--transition-bounce);
+  }
+
+  /* Attractive card style */
+  .card-warm {
+    @apply rounded-2xl border border-white/60 bg-white/90 backdrop-blur-sm;
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Subtle section backgrounds */
+  .section-warm {
+    background: linear-gradient(180deg, hsl(38 45% 98%) 0%, hsl(350 35% 97%) 100%);
+  }
+
+  .section-cream {
+    background: linear-gradient(180deg, hsl(38 50% 98%) 0%, hsl(0 0% 100%) 100%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
   }
 }

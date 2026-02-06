@@ -23,66 +23,69 @@ export function CTASection() {
     }
   };
 
-  return <section className="py-20 wellness-gradient relative overflow-hidden">
-    {/* Background Decorations */}
-    <div className="absolute top-10 left-10 w-32 h-32 bg-wellness-pink/20 rounded-full blur-2xl animate-pulse"></div>
-    <div className="absolute bottom-10 right-10 w-40 h-40 bg-wellness-yellow/20 rounded-full blur-2xl animate-pulse delay-1000"></div>
+  return (
+    <section className="py-20 wellness-gradient relative overflow-hidden">
+      <div className="absolute top-10 left-10 w-40 h-40 bg-wellness-pink/25 rounded-full blur-3xl animate-pulse" />
+      <div className="absolute bottom-10 right-10 w-48 h-48 bg-wellness-yellow/20 rounded-full blur-3xl animate-pulse [animation-delay:1s]" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-wellness-green-light/20 rounded-full blur-3xl" />
 
-    <div className="container mx-auto px-4 relative z-10">
-      <div className="text-center mb-12">
-        <h2 className="font-heading text-4xl md:text-6xl font-bold text-foreground mb-6">
-          Start Your Journey to
-          <span className="text-wellness-green block">Balanced Hormones</span>
-        </h2>
-        <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-8">
-          Take the first step towards natural hormone balance with our specially crafted seed cycling laddus
-        </p>
-      </div>
-
-      {/* Individual Product Blocks */}
-      <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
-        {/* Phase I Laddu */}
-        <div className="bg-yellow-100 rounded-3xl shadow-card p-8 text-center">
-          <img
-            src={phase1LadduProduct}
-            alt="Phase I Laddu"
-            className="w-48 h-48 mx-auto mb-6 object-cover rounded-full"
-          />
-          <h3 className="font-heading text-2xl font-bold text-foreground mb-3">
-            Phase I Laddu
-          </h3>
-          <p className="text-muted-foreground mb-4">
-            Flaxseeds & pumpkin seeds for follicular phase (Days 1-14)
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="text-center mb-14">
+          <h2 className="font-heading text-4xl md:text-6xl font-bold text-foreground mb-6">
+            Start Your Journey to
+            <span className="text-wellness-green block">Balanced Hormones</span>
+          </h2>
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-8">
+            Take the first step towards natural hormone balance with our specially crafted seed cycling laddus
           </p>
-          <div className="text-3xl font-bold text-wellness-green mb-6">₹390</div>
-          <Button variant="wellness" size="lg" onClick={scrollToChecker}>
-            Order Now
-          </Button>
         </div>
 
-        {/* Phase II Laddu */}
-        <div className="bg-pink-100 rounded-3xl shadow-card p-8 text-center">
-          <img
-            src={phase2LadduProduct}
-            alt="Phase II Laddu"
-            className="w-64 h-64 mx-auto mb-6 object-cover rounded-full bg-pink-100"
-          />
-          <h3 className="font-heading text-2xl font-bold text-foreground mb-3">
-            Phase II Laddu
-          </h3>
-          <p className="text-muted-foreground mb-4">
-            Sesame & sunflower seeds for luteal phase (Days 15-28)
-          </p>
-          <div className="text-3xl font-bold text-wellness-green mb-6">₹390</div>
-          <Button variant="wellness" size="lg" onClick={scrollToChecker}>
-            Order Now
-          </Button>
-        </div>
-      </div>
+        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
+          <div className="card-warm rounded-3xl p-8 text-center border-wellness-yellow/40 bg-gradient-to-b from-wellness-yellow/20 to-white/90">
+            <div className="relative inline-block mb-6">
+              <div className="absolute -inset-3 bg-wellness-yellow/30 rounded-full blur-xl" />
+              <img
+                src={phase1LadduProduct}
+                alt="Phase I Laddu"
+                className="relative w-48 h-48 mx-auto object-cover rounded-full"
+              />
+            </div>
+            <h3 className="font-heading text-2xl font-bold text-foreground mb-3">
+              Phase I Laddu
+            </h3>
+            <p className="text-muted-foreground mb-4">
+              Flaxseeds & pumpkin seeds for follicular phase (Days 1-14)
+            </p>
+            <div className="text-3xl font-bold text-wellness-green mb-6">₹390</div>
+            <Button variant="wellness" size="lg" onClick={scrollToChecker}>
+              Order Now
+            </Button>
+          </div>
 
-      {/* Delivery Information */}
+          <div className="card-warm rounded-3xl p-8 text-center border-wellness-pink/40 bg-gradient-to-b from-wellness-pink/25 to-white/90">
+            <div className="relative inline-block mb-6">
+              <div className="absolute -inset-3 bg-wellness-pink/25 rounded-full blur-xl" />
+              <img
+                src={phase2LadduProduct}
+                alt="Phase II Laddu"
+                className="relative w-64 h-64 mx-auto object-cover rounded-full"
+              />
+            </div>
+            <h3 className="font-heading text-2xl font-bold text-foreground mb-3">
+              Phase II Laddu
+            </h3>
+            <p className="text-muted-foreground mb-4">
+              Sesame & sunflower seeds for luteal phase (Days 15-28)
+            </p>
+            <div className="text-3xl font-bold text-wellness-green mb-6">₹390</div>
+            <Button variant="wellness" size="lg" onClick={scrollToChecker}>
+              Order Now
+            </Button>
+          </div>
+        </div>
+
       <div className="max-w-2xl mx-auto mb-12">
-        <div className="bg-wellness-yellow/30 border border-wellness-yellow/40 rounded-2xl p-6 shadow-soft">
+        <div className="card-warm rounded-2xl p-6 border-wellness-yellow/50 bg-gradient-to-r from-wellness-yellow/25 to-wellness-cream">
           <div className="flex items-center justify-center gap-3">
             <MapPin className="w-6 h-6 text-wellness-green flex-shrink-0" />
             <div className="text-center">
@@ -135,5 +138,6 @@ export function CTASection() {
         </p>
       </div>
     </div>
-  </section>;
+  </section>
+  );
 }

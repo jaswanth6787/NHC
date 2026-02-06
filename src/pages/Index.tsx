@@ -11,12 +11,11 @@ import { CTASection } from "@/components/CTASection";
 
 
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="min-h-screen">
-
-
+    <div className="min-h-screen flex flex-col">
       <Navbar />
       <HeroSection />
 
@@ -67,6 +66,7 @@ const Index = () => {
       <FAQSection />
 
       <CTASection />
+      <Footer />
     </div>
   );
 };

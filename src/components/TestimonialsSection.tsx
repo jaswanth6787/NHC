@@ -19,7 +19,7 @@ const testimonials = [
 
 export function TestimonialsSection() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 section-cream">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -29,28 +29,23 @@ export function TestimonialsSection() {
             Join thousands of women who have transformed their cycles naturally
           </p>
         </div>
-        
+
         <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {testimonials.map((testimonial, index) => (
-            <div 
+            <div
               key={index}
-              className="bg-wellness-cream/50 p-8 rounded-2xl shadow-card hover:shadow-hero transition-smooth hover:scale-105"
+              className="card-warm p-8 hover:shadow-hero transition-smooth hover:-translate-y-1 border-wellness-pink/20"
             >
-              {/* Rating Stars */}
-              <div className="flex justify-center mb-4">
+              <div className="flex justify-center mb-4 gap-0.5">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 text-wellness-green fill-current" />
+                  <Star key={i} className="w-5 h-5 text-amber-400 fill-amber-400" />
                 ))}
               </div>
-              
-              {/* Quote */}
-              <p className="text-foreground text-center mb-6 italic leading-relaxed">
+              <p className="text-foreground text-center mb-6 italic leading-relaxed text-lg">
                 "{testimonial.quote}"
               </p>
-              
-              {/* Customer Info */}
               <div className="text-center">
-                <div className="w-16 h-16 bg-wellness-green-light/50 rounded-full mx-auto mb-4 flex items-center justify-center">
+                <div className="w-16 h-16 bg-gradient-to-br from-wellness-green/20 to-wellness-green-light/60 rounded-full mx-auto mb-4 flex items-center justify-center">
                   <span className="text-wellness-green font-semibold text-lg">
                     {testimonial.name.split(' ').map(n => n[0]).join('')}
                   </span>
@@ -65,17 +60,17 @@ export function TestimonialsSection() {
             </div>
           ))}
         </div>
-        
+
         <div className="text-center mt-12">
-          <div className="bg-wellness-green-light/30 p-8 rounded-2xl max-w-2xl mx-auto">
+          <div className="card-warm p-8 max-w-2xl mx-auto bg-gradient-to-br from-wellness-green-light/40 to-wellness-cream border-wellness-green/20">
             <h3 className="font-heading text-2xl font-semibold text-foreground mb-4">
               Join Our Happy Community
             </h3>
             <p className="text-lg text-muted-foreground mb-4">
               The women trust our laddus for their hormone balance journey
             </p>
-            <div className="flex justify-center items-center space-x-4 text-wellness-green">
-              <Star className="w-6 h-6 fill-current" />
+            <div className="flex justify-center items-center gap-3 text-wellness-green">
+              <Star className="w-6 h-6 fill-amber-400 text-amber-400" />
               <span className="text-2xl font-bold">4.7/5</span>
               <span className="text-muted-foreground">Average Rating</span>
             </div>

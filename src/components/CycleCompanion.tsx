@@ -267,21 +267,20 @@ export const CycleCompanion = () => {
   };
 
   return (
-    <section id="cycle-phase-checker" className="py-16 px-4 bg-gradient-to-b from-pink-50 to-pink-100/50">
+    <section id="cycle-phase-checker" className="py-16 px-4 wellness-gradient">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3 flex items-center justify-center gap-3">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-3 flex items-center justify-center gap-3">
             Cycle Phase Checker
           </h2>
-          <p className="text-muted-foreground">
+          <p className="text-muted-foreground text-lg">
             Track your menstrual phase and get personalized laddu delivery plans
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
-          {/* Left Card - Form */}
-          <Card className="shadow-xl border-2 border-wellness-pink/30 transition-all hover:shadow-2xl">
-            <CardHeader className="bg-wellness-pink/20 rounded-t-2xl">
+        <div className="grid md:grid-cols-2 gap-8">
+          <Card className="card-warm border-2 border-wellness-pink/30 hover:border-wellness-pink/50 transition-smooth">
+            <CardHeader className="bg-gradient-to-br from-wellness-pink/25 to-wellness-cream rounded-t-2xl">
               <CardTitle className="text-xl flex items-center gap-2 text-foreground">
                 Cycle Phase Checker <span>📅</span>
               </CardTitle>
@@ -342,9 +341,8 @@ export const CycleCompanion = () => {
             </CardContent>
           </Card>
 
-          {/* Right Card - Results */}
-          <Card id="personalized-plan" className="shadow-xl border-2 border-wellness-green/30 transition-all hover:shadow-2xl">
-            <CardHeader className="bg-wellness-green/20 rounded-t-2xl">
+          <Card id="personalized-plan" className="card-warm border-2 border-wellness-green/30 hover:border-wellness-green/50 transition-smooth">
+            <CardHeader className="bg-gradient-to-br from-wellness-green/20 to-wellness-green-light/40 rounded-t-2xl">
               <CardTitle className="text-xl flex items-center gap-2 text-foreground">
                 Your Personalized Plan 🌿
               </CardTitle>
